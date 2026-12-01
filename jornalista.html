@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoPortal • Perfil Jornalista</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+<body>
+
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="login.html">Entrar</a>
+    </nav>
+
+    <main class="main">
+        <section class="cadastro-card">
+
+            <div class="cabecalho">
+                <h1>Perfil profissional</h1>
+                <p>Preencha seus dados como jornalista.</p>
+            </div>
+
+            <form id="perfilJornalistaForm">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Digite seu nome completo"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="mtr">Registro profissional (MTR)</label>
+                    <input
+                        type="text"
+                        id="mtr"
+                        placeholder="Digite seu MTR"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="biografia">Biografia profissional</label>
+                    <textarea
+                        id="biografia"
+                        placeholder="Conte um pouco sobre sua experiência profissional"
+                        rows="5"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn-cadastrar">
+                    Salvar perfil
+                </button>
+
+            </form>
+
+            <div id="resultado"></div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>InfoPortal © 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/jornalista.js"></script>
+
+</body>
+</html>
